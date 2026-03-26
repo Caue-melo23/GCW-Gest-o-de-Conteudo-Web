@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern UI</title>
+
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #1e293b, #020617);
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+
+nav {
+  background: transparent;
+  box-shadow: none;
+  padding: 0 40px;
+}
+
+nav a {
+  color: #cbd5f5;
+  font-weight: 500;
+}
+
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+}
+
+.hero-text h1 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #94a3b8;
+}
+
+.btn-main {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  border-radius: 30px;
+  padding: 0 40px;
+  height: 55px;
+  line-height: 55px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  transform: scale(1.05);
+}
+
+/* GLASS CARD */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+
+.features {
+  padding: 100px 10%;
+}
+
+.feature-card {
+  padding: 40px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #0f172a, #020617);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+
+footer {
+  text-align: center;
+  padding: 50px;
+  color: #64748b;
+}
+
+
+@media(max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-wrapper">
+    <a href="#" class="brand-logo">MELO</a>
+    <ul class="right hide-on-med-and-down">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Work</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Portfolio Melo.</h1>
+
+    <a class="btn btn-main">Explorar</a>
+  </div>
+
+  <div class="glass">
+    <h5></h5>
+    <p>Layout baseado em tendências atuais de design digital.</p>
+  </div>
+</section>
+
+
+<section class="features">
+  <div class="grid">
+
+    <div class="feature-card">
+      <h5>Performance</h5>
+      <p>Carregamento rápido e estrutura otimizada.</p>
+    </div>
+
+    <div class="feature-card">
+      <h5>Responsivo</h5>
+      <p>Funciona perfeitamente em qualquer tela.</p>
+    </div>
+
+    <div class="feature-card">
+      <h5>Escalável</h5>
+      <p>Base pronta para projetos maiores.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+</body>
+</html>
